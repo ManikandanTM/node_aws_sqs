@@ -1,0 +1,30 @@
+{
+  "name": "inventory",
+  "version": "1.0.0",
+  "description": "Order Processing System",
+  "main": "app.js",
+  "scripts": {
+    "start": "node ./src/app.js"
+  },
+  "keywords": [
+    "order",
+    "inventory",
+    "customer",
+    "queue"
+  ],
+  "type": "module",
+  "author": "Manikandan",
+  "license": "ISC",
+  "dependencies": {
+    "aws-sdk": "^2.1608.0",
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.5.0",
+    "mongoose": "^8.3.2",
+    "uuid": "^9.0.1"
+  }
+}

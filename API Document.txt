@@ -1,0 +1,103 @@
+API Document:
+-------------
+
+(Note: use the x-www-form-urlencoded)
+
+
+Customer APIs:
+--------------
+
+1. Customer Creation:
+
+    method: POST
+    url : http://localhost:3001/api/createcustomer
+    params: name, email, password, phoneNumber, bio
+
+2. Customer Login:
+
+   method: POST
+   url : http://localhost:3001/api/signin
+   params: email, password
+
+3. Get Customer Details:
+
+   method: GET
+   url : http://localhost:3001/api/customer/:customerId
+
+4. Customer Updation:
+
+   method: POST
+   url : http://localhost:3001/api/updatecustomer
+   params: customer_id, name, email
+
+5. Customer Password Change:
+
+   method: POST
+   url : http://localhost:3001/api/changepassword
+   params: customer_id, password, new_password, confirm_password
+
+6. Customer Deletion :
+
+   method: POST
+   url : http://localhost:3001/api/deletecustomer
+   params: customerId
+
+
+Product APIs:
+-------------
+
+1. Product Creation:
+
+    method: POST
+    url : http://localhost:3001/api/createproduct
+    params: name, description, model, price
+
+2. All Products List:
+
+    method: GET
+    url : http://localhost:3001/api/allProducts
+
+3. Get Product By Id:
+
+   method: GET
+   url : http://localhost:3001/api/product/:productId
+
+4. Product Updation:
+
+   method: POST
+   url : http://localhost:3001/api/updateproduct
+   params: productId, description, model
+
+5. Product Deletion :
+
+   method: POST
+   url : http://localhost:3001/api/deleteproduct
+   params: productId
+
+Order APIs:
+-----------
+
+1. Order Creation:
+
+    method: POST
+    url : http://localhost:3001/api/createorder
+    params: customerId, productId
+
+2. All Orders List:
+
+    method: GET
+    url : http://localhost:3001/api/allorders
+
+3. Get Order By Id:
+
+   method: GET
+   url : http://localhost:3001/api/order/:orderId
+
+4. Order Updation:
+
+   method: POST
+   url : http://localhost:3001/api/updateorder
+   params: orderId, status
+
+
+
